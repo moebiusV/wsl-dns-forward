@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings: the front page is README.md
+title: wsl-dns-forward
+description: "Fixes .local (rendezvous) DNS addresses in WSL2 for Windows 10 and Windows 11."
+theme: jekyll-theme-cayman
+show_downloads: false
+markdown: kramdown
+kramdown:
+  parse_block_html: true
